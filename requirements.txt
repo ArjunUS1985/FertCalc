@@ -1,0 +1,2 @@
+# No external dependencies needed - uses only Python stdlib (tkinter, dataclasses)
+# PyInstaller will bundle everything needed

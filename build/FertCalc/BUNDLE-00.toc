@@ -1,0 +1,3 @@
+([('FertCalc',
+   '/Users/arjunbhattacharjee/FertCalc/dist/FertCalc',
+   'EXECUTABLE')],)
